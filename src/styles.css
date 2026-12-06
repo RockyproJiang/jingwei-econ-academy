@@ -1,0 +1,148 @@
+/* =========================================================
+   经纬学堂 · 全局设计系统
+   气质：文艺书卷 × 学术讲义。暖米纸底、黛蓝主色、赤陶批注色。
+   重设计要点：在不改动配色的前提下，强化信息层级、可读性、
+   键盘可达性、响应式与公式/图表的溢出保护。
+   ========================================================= */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* 色彩 */
+  --bg: #f5f2ea;          /* 暖米纸底 */
+  --bg-2: #ede9dd;
+  --card: #fffdf8;
+  --ink: #2e2c26;
+  --ink-2: #56544c;
+  --ink-3: #8b897e;
+  --line: #e0dccf;
+  --line-2: #cbc7b8;
+  --primary: #3e5c76;     /* 黛蓝 */
+  --primary-2: #5c7d9c;
+  --primary-tint: #e9eff4;
+  --accent: #c4693f;      /* 赤陶（划重点/批注） */
+  --accent-tint: #f7e9e1;
+  --green: #6e8b5e;       /* 苔绿（掌握标记） */
+  --green-tint: #eef3ea;
+  --gold: #b08d3e;
+
+  /* 字体 */
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'STSong', 'SimSun', serif;
+  --sans: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', 'Consolas', monospace;
+
+  /* 形与影（新增层级，保持克制） */
+  --radius: 10px;
+  --radius-sm: 7px;
+  --radius-lg: 14px;
+  --shadow: 0 2px 14px rgba(46, 44, 38, .07);
+  --shadow-lg: 0 12px 30px rgba(46, 44, 38, .14);
+  --ring: 0 0 0 3px rgba(196, 105, 63, .35);   /* 键盘焦点环 */
+  --head-h: 62px;                               /* sticky 顶栏高度 */
+}
+
+html {
+  scroll-behavior: smooth;
+  /* 锚点跳转时给 sticky 顶栏留出空间，标题不被盖住 */
+  scroll-padding-top: calc(var(--head-h) + 16px);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 纸纹 */
+body::before {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(rgba(46,44,38,.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46,44,38,.018) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+#app { position: relative; z-index: 1; min-height: 100dvh; display: flex; flex-direction: column; }
+
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; width: 100%; }
+
+button { font-family: inherit; cursor: pointer; }
+a { -webkit-tap-highlight-color: transparent; }
+
+/* 全局键盘焦点：所有可交互元素都应有清晰可见的焦点环（无障碍 / 一目了然） */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection { background: var(--accent-tint); color: var(--ink); }
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #cfcaba; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #b9b3a1; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* 通用卡片 */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease;
+}
+
+/* 通用等宽字体工具类 */
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* ---------- KaTeX 公式：窄屏不溢出、块级公式横向滚动 ----------
+   根因：grid / flex 子项的 min-width 默认是 auto，一条 nowrap 的长公式
+   会把卡片本身撑宽（而不是在卡片内滚动）。所以「承载公式的容器」
+   必须显式允许收缩（min-width:0），滚动只发生在 .katex-display 上。 */
+.katex { font-size: 1.02em; }
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 6px 2px 8px;
+  margin: 10px 0 14px !important;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.katex-display > .katex { white-space: nowrap; }
+
+/* 公式容器的收缩许可（这是窄屏溢出的真正开关） */
+.formula-card, .f-tex, .frow, .lesson, .lesson-inner, .ex-body, .qa-a,
+.bq-answer, .bq-card, .kp-text, .kp-ex, .kpe-t, .kpe-q, .kpe-a,
+.term-text, .chart-block, .ex-block, .lesson-body, .fb-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* 行内公式 / 长串在长段落里允许换行，避免撑破容器 */
+.lesson-body p, .f-note, .q-text, .qa-a, .bq-answer, .term-text, .kp-text {
+  overflow-wrap: break-word;
+}
+
+/* ---------- 响应式细节：长单词/URL/公式不横向撑破页面 ---------- */
+body { overflow-x: hidden; }
+img, svg, canvas { max-width: 100%; }
+
+/* 动画：路由级入场动画（只动位移——后台窗口动画冻结时内容也始终可见） */
+.route-fade { animation: routeIn .26s ease both; }
+@keyframes routeIn {
+  from { transform: translateY(12px); }
+  to { transform: none; }
+}
+
+/* 尊重「减少动态效果」的系统设置 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

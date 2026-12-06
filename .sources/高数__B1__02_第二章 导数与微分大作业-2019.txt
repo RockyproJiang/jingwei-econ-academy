@@ -1,0 +1,276 @@
+ 1                                                                         
+                                                                           .
+                               1 
+
+
+1. f (x)  x0 " f+(x0 )  f-(x0 ) "" f (x)  x0 "
+
+2.  f (x)  x = 0  f (0) = 0, f (0) = 3  lim f (4x) - f (x) =            .
+
+                                             x0             x
+
+3.  f (x)  x0  lim            f 2 (x0 + 3x) - f 2 (x0 )  =        .
+
+    x0                              x
+
+4.  f (x) = e-2x  f (ln x) =            f (ln x) =                   .
+
+5.  f (x)  lim f (x0 + ax) - f (x0 - bx) = .
+x0                               x
+
+6.  y = f (x)  x0  f (x0 + x) - f (x0 ) = 2x02x + 3x0 (x)2 ,
+
+ f (x)  x0  dy x=x =                   .
+
+                              0
+
+7.  d[ln(1+ x)] = f (x)d(arctan x)  f (x) =                    .
+
+8.  ye x + ln y = 1 (0,1)  .
+
+ 1__2019                                                                      1 / 7
+ 1                                                            
+
+x = 2et
+9.   -t  t = 0                                    .
+y = e
+
+10.  y = x2 ln x,  y =        y = e f (x)  y =         .
+
+11. f (x) = sin x + cos x  f (27) ( )  .
+
+                  2
+
+12. y = 5x7 + 3x5 - 2x2 +10 ,  y(8) = .
+
+
+
+1.  f (u)  y = f (ln3 x)  dy = .
+                                              dx
+
+A f (ln3 x) B 3ln2 xf (ln3 x)  C 3ln2 x [ f (ln3 x)]      D 3ln2 x f (ln3 x)
+                                      x                          x
+
+2.  x = 0                      .
+     A f (x) = x x
+                                 B f (x) = sin x
+             1          x0                                x0
+             x sin      x=0                   x2 +1       x0
+C f (x) =  x                    D f (x) = 
+             0
+                                              x
+
+ 1__2019                                                                      2 / 7
+ 1                                                                   
+
+3.  x = 0  .
+
+             sin x                                       1
+                       x0                           arctan , x  0
+A f (x) =  x           x=0             B f (x) =             x
+             0
+                                                    0,          x=0
+
+    2 1                x0                           x            x0
+    x cos              x=0                          1           x=0
+C f (x) =           x                  D f (x) = 1 + e x
+                                                    0
+    0
+
+4.  y = f (x)  x0  x  x0  x0 + x  lim y - dy =  .
+                                                                    x0 x
+
+      A0 B1 C f (x) - dx D
+                                                         x
+
+5.  f (x)  x0  f (x)  x0                              .
+
+A             B             C          D
+
+6.  lim f (x + 2x) - f (x) = x2 - 3x  df ( 1 ) =        .
+x0            x                        x
+                                                          D1
+A 3x -1 dx          B 2 1- 3x dx   C 4 3x -1 dx
+       x                 2x             2x
+
+7.  f (x)  lim f (1) - f (1 + x) = 2  f (x)  (-1,2)  .
+                            x0     2x
+
+A y = 4x + 6        B y = -4x - 2      C y = x + 3           D y = -x +1
+
+              1
+              x sin x  0
+8.  f (x) =  x                    , f (x)  x = 0 (       ).
+
+               0            x=0
+
+A.                     B.                 C.                              D. 
+
+ 1__2019                                                                       3 / 7
+ 1                                                                
+
+9.  d f (x) = g(x), h(x) = x2 , d f [h(x)] (               ) .
+dx                                  dx
+                                                     D 2xg(x2 )
+A g(x2 )  B 2xg(x)                  C x2g(x2 )
+
+10. , (                    )  f (x)  x0 .
+
+A. lim+ f (x) = lim f (x)  B. lim f (x) = f (x0 )    C. f (x0 )   D. f (x)  x0 
+xx0       xx0
+                                 xx0
+
+
+1.  y = y(x)  ex+y + cos xy = 0  dy .
+
+2.  f (x) = ln(x +1), y = f [ f (x)]  dy .
+                                               dx
+
+3.  y = f (ex )e f (x) , f (x)  dy  dy .
+                                           dx
+
+4. y = 5 x - 2(3 - x)  y .
+             (x +1)
+
+                                 1
+
+5.  y = (1+ x)x (x  -1)  y .
+
+6.  y = x2x (x  0) , y .                                                         4 / 7
+
+ 1__2019
+ 1                                                 
+
+7.  xe f ( y) = ey , y .
+
+8.  ye xy - x +1 = 0  dy .
+                                  dx x=0
+
+9.  xy3 - 3x2 = (x -1) y +1 y(0) .
+
+x = arctan t            2,  dy d 2 y
+10.  2                            2.
+ y = t - ln(1+ t ) dx  dx
+
+
+
+                            1
+               x arctan , x  0
+1.  f (x) =                    x        x = 0 .
+
+               0,                 x=0
+
+                 e2x + b  x  0  a, b  f (x)  x = 0  f (x) .
+2.  f (x) =               x0
+
+                 sin ax
+
+                x2 + a    x0       a,b, c  f (x) 
+                          x=0
+3.  f (x) = 0             x0
+
+        bx  +  c
+        
+
+ 1__2019                                                     5 / 7
+ 1                                                               
+
+
+
+1.  f (x)  y = f (sin2 x) + f (cos2 x) , u = cos x  dy + sin x dy = 0
+                                                             dx       du
+
+2. f (x)  x = 0 lim f (x) = A  f (0) = A.
+                                 x0 x
+
+
+
+                                                          1
+
+1 f (x)  f (x)  0  f (0) = f (0) = 1 lim[ f (x)] x = (           ) .
+                                              x0
+
+A 1    B -1                              C e  D e -1
+
+2. y = x sin x 1- ex  dy .
+
+                                     dx
+
+3.  y = x ln f (-x)  f (x)  y .
+
+     x = 3t 2 + 2t + 3                                dy
+4.  y                      y = y(x)  .
+     e sin t - y + 1 = 0                              dx
+
+ 1__2019                                                                  6 / 7
+ 1                                                                                    
+
+                                                       
+
+ 
+
+1  29 3 6 f (x0 ) f (x0 )                              4 - 2 2  - 3 2    5 (a + b) f (x0 )  6 2x02x
+                                                               x    x    120
+
+7 2 x 8 x + 2y - 2 = 0                9 y -1 = - 1 (x - 2)
+                                                    2
+
+10      2ln x + 3 f ( x) e f (x) +  f ( x)2 e f (x)            110
+
+                                     
+
+                3D           4A       5C 6C 7A 8B 9D 10B
+   1D 2A
+
+ 
+
+        y sin xy - e x+ y                 2 dy = 1
+1 dy = x+ y                dx                  dx [1+ ln(x +1)](x +1)
+        e - x sin xy
+
+3 dy = f (e x )e xe f (x) + f (e x )e f (x) f (x)
+    dx
+    dy = [ f (ex )exe f (x) + f (ex )e f (x) f (x)]dx
+
+4 y = 5 (x - 2)(3 - x) [ 1 - 1 - 5 ]
+               (x +1) 2(x - 2) 2(3 - x) x +1
+
+                x1 x - (1 + x)ln(1 + x)                                x1              2x x  1                 
+5 y = (1 + x)                                                     6 y = y  2  + ln 2 ln x  = x  2  + ln 2 ln x 
+                               x (1 + x)2                              x                  x                    
+
+7 y = y      e f (y)                  8 dy =0                     9 y(0) = 0
+                                          dx x=0
+        e - xf ( y)e' f (y)
+
+10 dy = 2t3  2 d 2 y = 6t2 (1+ t2 )
+    dx          dx
+
+1 f (x)  x = 0                                                                        x0
+                                                                                      x0
+                                                                            2e 2 x
+
+   2 a = 2, b = -1  f (x)  x = 0  f (x) = 
+
+                                                                            2 cos 2x
+     3 a = b = c = 0
+
+1. 2.  f (0) = 0
+
+
+
+1 . C           x sin x 1- ex [ 1 + cot x -            ex
+                                                           x]
+2. dy = 1                          x         2(1- e )
+   dx 2
+
+3. y =   - 2 f (- x) f (- x) f (- x) -  f (- x)2
+                           +x
+             f (- x)                  f (- x)2
+
+    dy yt'            ey cos t
+4. = ' =
+    dx xt (2 - y)(6t + 2)
+
+ 1__2019                                                                                        7 / 7
+

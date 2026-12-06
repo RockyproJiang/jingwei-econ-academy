@@ -1,0 +1,382 @@
+                                               
+
+         B2  
+
+
+
+1.   2,1,4               x               .
+
+                        x2 z2
+2.  xoz  2  2  1 x                                                 .
+                        ac
+
+        y 2 2
+3.  f  x  y,   x  y  f 1, 2           .
+        x
+
+
+4.  z      yx                                                   .
+
+        2ln  x  y 12
+
+5.  z  arccos x ___________________.
+                     ln( xy)
+
+6. lim sin(xy) = .
+    ( x, y)(0,2) x
+
+7.  z  exy  z                  , z 2 = .
+                     x          xy
+
+8.  f (x, y)  x sin y  (x 1) arcsin y , fy(1, )  ______ __.                .
+                                                  x
+                                                                    2 z  2 z .
+9.  f (x, y)  x2  ( y 1) cos y  fx(2,1)  ______ __.                     xy yx
+                                    x
+
+10.  f (x) [1,1]  sin x f (t)dt =
+
+                                               x cos y
+11.  z  f (x, y) 
+
+12. z  f  x, y, y  22x , dz  .
+
+                                  dx
+
+         y                     z
+13.  z  f  xy,   f                          .
+         x                     x
+
+14. z  ln x  y 2,1 dz = .
+             x y
+
+15.  z  x2  2xy  4 y2  y3                                    .
+                                                         
+
+16.  f (x, y)  D  z  x2 y   f (x, y)dxdy  z =                            .
+                                        D                y
+
+17.  D : x  y  1  (x2 y+2)dxdy =              .
+
+                      D
+
+18.   ( y2 sin x 1)dxdy  ____________.
+              x2  y2 1
+
+19.  D  {(x, y) 1  x2  y2  4 }  dxdy                 _.
+
+                                D
+
+              1    x                       .
+20.   dx 2 f (x, y)dy =
+              0    x
+
+21.  D : x2  y2  2x   f (x, y)dxdy                                          .
+
+                         D
+
+22. D  y  ln x , y  1, y  3 , x  0  D d =                .
+
+                                                     D. z 2  2yz  y2  1
+
+1.  (0, 1 , 1 )  x  .
+             22
+
+      A. 2x2  y 2  1 B. 2z 2  y 2  1 C. x  y  z  1
+
+2.  f  x, y  2  xy  4  0, 0  f 0, 0                         .
+                                                            .
+                           xy
+                                                             . z  f x, y
+A. 0          B.4        C.1/4     D. 1/4
+
+3.  f  x, y        xy
+
+                    xy  0, 0  f 0, 0  
+                 2e 1
+
+A0    B. 2               C. 2      D. 1/2
+
+4. z  f x, y x, y z  z  f x, y
+
+                                        x y
+
+ x, y f x, y z  z                                    .
+
+                                                x y
+
+A.                    B.                C.                  D.
+
+5. z  f x, y x, y z  z  f x, y .
+
+                                                          x y
+
+A.                              B. 
+
+C.                              D. 
+                                                        
+
+6.  z  f x, y (x0, y0 )  .
+
+A.             B.  C.                               D. 
+
+7.  z  ln( y  x)          x  .
+
+                       1 x2  y2
+
+A. y  x  0, x2  y2  1            B. y  x  0, x2  y2  1
+
+C. y  x  0, x2  y2  1            D. y  x  0, x2  y2  1
+
+8.  z  ln( y  x)  x arcsin(x2  y2 )  .
+
+A. y  x, x  0, x2  y2  1  B. y  x, x  0, x2  y2  1
+
+C. y  x, x  0, x2  y2  1  D. y  x, x2  y2  1
+
+9.  lim 3x  y  .
+          x0 y0 x  y
+
+A.  0      B.                    C. 1/2       D.  0 1/2
+
+10.  z  f  x, y  fxy (x, y) = k fy(x, y)   .
+
+A. k 2 /2  B. ky                 C. ky   x D. kx   y
+
+12. z  (x2  y2 )   z  .
+
+A x z  y z  0      B. y z  x z  0       C. x z  y z  0     D. y z  x z  0
+       x y               x y                   x y               x y
+
+13.  z  f  x, y  F  x, y, z  0  F  a, F  b, z  c  z   .
+                                        x y x           y
+
+A. bc      B.  bc                C. ac    D.  ac
+    a            a                   b          b
+
+14.  fx (x0, y0 )  0, fy (x0, y0 )  0  (x0 , y0 )  f (x, y)  .
+
+A.         B.  C.                                   D.  dz  0
+
+15.  f (x, y)  x2  xy  (0, 0)  .
+
+       A.  B.  C.                                         D. 
+
+16.  z  xy  x  y  1 .
+
+    1      B 1            C.  1         D. 1
+                4               4          .
+A.
+
+    2
+
+17.  0, 0  z  x2  2xy  4 y2  y3 
+
+A.  B. C.                                     D.
+                                                                                      
+                                                                                D : x2  y2  a2 .
+18.   a2  x2  y2 dxdy  
+                                                                     D
+
+A. 0   B. 2  a3                  C. a3        D. 2  a3
+          3                                        2
+
+19.   1 x2  y2 dxdy                                                             D : x2  y2  1 
+                                                                      D
+
+A. 2                 B. 0 C.            D. 2 
+    3                                        2
+
+20.  I   x3 sin ydxdy  D : x  1, y  1 I   .
+                      D
+
+A e                  B. e  2            C. 2                             D. 0
+
+21. I   y3 sin x2 dxdy , D : x + y  1,  I           .
+                 D
+                                                        D. e  2
+A. e                       B. 0         C. 2
+
+23. I   ex2  y2 d ,  D: x2  y2  4           .                                  D. e4
+                D       B. 2 (e4 1)
+      A.  (e4 1)                        C.  (e4 1)
+           2
+
+24. D  xoy  (1,1)  (1,1)  (1,1)  D1  D 
+
+ (xy  cos x sin y)dxdy   .
+
+D
+
+A. 2 cos x sin ydxdy B. 2 xydxdy C. 4 (xy  cos x sin y)dxdy D. 0
+D1                               D1             D1
+
+
+
+1.  lim 2 2 xy .
+               x0 y0 x  y
+
+                sin(x2 y)
+2.  lim 2 2 .
+
+            x0 y0 x  y
+
+3.  z  xexy  z  z2 .
+                      x xy
+
+4.  f (x, y)  sin(xy)  x2 y3 .
+                                                                 
+
+5.  z  x3  2xy  y2  (1, 1) .
+
+6.  z  xy  yt, y  ex ,t  sin x  dz .
+                                             dx
+
+7.  z  eu sin v , u  x2 y , v  x  y  z  z .
+                                                            x y
+
+8.  z  f (xy, x2  y2 )  f  2 z .
+                                                       yx
+
+              y x  u
+9.  u  f  ,   .
+
+              x z  x
+10.  sin(x  y  2z)  x  y  2z  z(x, y)  z + z .
+
+                                                                        x y
+
+11.  x2  y3  z2  xez  z(x, y)  z  z .
+                                                                         x y
+
+12.  z  x3  4x2  2xy  y2 .
+
+13.  z  x2  xy  y2  9x  6y 1.
+
+1  x2
+14.   dx f (x, y)dy .
+0  0
+                               
+
+15.  1 dx1x f (x, y)dy .00
+
+16.   xyd  D  y  x  x  x  1.
+
+                   D
+
+17.   exyd  D  (x, y) | 0  x  1,0  y  1.
+                                      D
+
+18.  I   sin x dxdy  D  y  x, y  x , x  2 .2
+Dx
+
+19.  I   sin(x2  y2 ) dxdy  D :  x2  y2  2 .
+                                            D
+
+20.  D  x2  y2  1  ex2  y2 dxdy   e x2  y2 dxdy .
+                            D                  D
+
+21.   x dxdy  D  x2  y2  1, y  x, x  0 .
+
+                      Dy
+
+
+1.  V 
+ 3 2 .
+    
+
+2 q1, q2  p1, p2 
+
+q1  24  0.2 p1, q2  10  0.05 p2 ,  C  35  40q1  q2  
+
+
+
+3 V =32 
+
+4.  R  x  y 
+ R  15 14x  32y  8xy  2x2 10y2 , 
+
+
+
+5.  a2 .
+
+6.  50.
+
+
+1. u  F(xy, yz)  x u  z u  y u .
+                                x z y
+
+2. z  f [exy , cos(xy)]  f  x z  y z  0 .
+                                                                  x y
+
+3. F(u, v)  F(cx  az, cy  bz)  0  z  f (x, y)  a z  b z  c .
+                                                                                                    x y
+                                                                  
+                                               
+
+1 17                            x2 y2  z2             3  1          4 y  x  0, x2  y2  1  2
+     51  xy, x  1           2 2  2  1                       3
+                            a          c
+
+                            62         7 yexy  exy 1  xy          8 1            94
+
+    10 f (sin x) cos x            2z 2z               12  fx      f   22x1 ln 2
+                            11  
+                                                                   y
+                                 xy yx
+
+                       y        14  2 dx  4 dy          15 0, 0 0
+    13 f1 y  f2   2                     33
+
+                       x
+
+    16 x2             174              18             19 3
+
+       1        y                           2 2 cos                    22 e3  e
+    20  dy f (x, y)dx
+                                21   d  f (r cos ,r sin )rdr           9B 10D
+       0     y                         2       0                       19 A 20D
+
+1D 2D 3C 4A 5B 6D 7C 8B
+
+11A 12B 13A 14C 15A 16C 17B 18B
+
+21B 22D 23C 24A 25B
+
+1                     20        3 (1 xy)exy  (2x  x2 y)exy
+
+    2 f 2 3 2 f 2
+4 2   y sin xy  2y ,  cos xy  xy sin xy  6xy
+    x                       xy
+
+2 f  x2 sin xy  6x2 y, 2 f  cos xy  xy sin xy  6xy2
+y2                      yx
+
+5 dz  dx  4dy               6 ex 1 x  sin x  cos x
+
+7 z  ex2y[2xy sin(x  y)  cos(x  y)]               z  ex2y[x2 sin(x  y)  cos(x  y)]
+    x                                             y
+
+8 f1 xyf11  2(x2  y2 ) f12  4xyf22           9 u   2y f1 1 f2     10 z  z  1
+                                               x x        z            x y
+
+    z 2x  ez          z 3y2            12 z 0, 0  0               13 z 4,1  20
+11                      
+    x 2z  xe  y 2z  xez         z
+
+14 1dy1 f (x, y)dx                  1     1 y                161/6               17 (e 1)2
+                            15  dy f (x, y)dx
+    0     y                         0     0
+
+18 1 (1 cos 2)              19 2               20  (e 1)                         21 1 ln 2
+      2                                           4            2                       4
+
+ 1 x  y  z  3 V                     p1  80
+                                2               L  605         3 x  y  4, z  2
+                                    p2  120
+
+4 0.75 1.25  39.25 
+
+5 V  6 a3                       6 x  y  z  50
+                        36                         3
+

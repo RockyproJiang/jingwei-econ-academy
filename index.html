@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>经纬学堂 · 经济管理学习站</title>
+  <link rel="stylesheet" href="./katex/katex.min.css" />
+  <style>
+    /* 备案条在 JS 加载前也保持正确布局，避免图标/文字错行 */
+    #site-beian-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;font-size:12px;line-height:1.7}
+    #site-beian-bar img{display:inline-block;width:20px;height:20px;max-width:none;flex:0 0 auto;vertical-align:middle;margin-right:4px}
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
